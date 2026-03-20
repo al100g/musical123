@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Affectionate A1 - Mood App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hi, I’m A1 - Your Musical Companion 🎶</h1>
+    <p>This app is designed with ❤️ by Andy G Bubble MC (Andrew Garlick).</p>
+    <p>Let me know how you feel, and I’ll take care of the perfect tune!</p>
+  </header>
+  <main>
+    <h2>How are you feeling today?</h2>
+    <button onclick="setMood('happy')">😊 Happy</button>
+    <button onclick="setMood('calm')">😌 Calm</button>
+    <button onclick="setMood('sad')">😢 Sad</button>
+    <button onclick="setMood('energetic')">💪 Energetic</button>
+    <button onclick="setMood('high')">🌈 High</button>
+    <button onclick="setMood('drunk')">🍹 Drunk</button>
+
+    <p id="emotion-message" style="margin-top: 20px;">I’m ready to find your perfect song! 🎶</p>
+    <button onclick="recommendSong()">🎵 Let A1 Pick a Song</button>
+
+    <p id="song-info" style="margin-top: 20px;"></p>
+    <audio id="audio-player" controls></audio>
+  </main>
+  <footer>
+    <p>Copyright © 2026 Andy G Bubble MC (Andrew Garlick). All rights reserved.</p>
+    <p>Made with ❤️ to spread musical joy and comfort!</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
